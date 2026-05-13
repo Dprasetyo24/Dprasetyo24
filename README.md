@@ -16,7 +16,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **Hacktiv8 Comprehensive Data Analytics Bootcamp** graduate — Score: **82.41%**
-- 💼 **1 year 8 months** experience as Technical Writer at PT. Federal International Finance
+- 💼 **3 year 9 months** experience as Technical Writer at PT. Federal International Finance
 - 🔍 Passionate about building data pipelines, uncovering patterns, and communicating data stories
 - 🌱 Currently deepening skills in **Data Engineering** and **Data Analytics**
 - 📍 Based in Jakarta, Indonesia
